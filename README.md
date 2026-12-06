@@ -44,6 +44,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/ankit-gupta-git/leetcode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ankit-gupta-git/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/ankit-gupta-git/leetcode/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
+| [1929-concatenation-of-array](https://github.com/ankit-gupta-git/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ankit-gupta-git/leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/ankit-gupta-git/leetcode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/ankit-gupta-git/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
@@ -100,6 +101,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0043-multiply-strings](https://github.com/ankit-gupta-git/leetcode/tree/main/0043-multiply-strings/) | Medium |
+| [1929-concatenation-of-array](https://github.com/ankit-gupta-git/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/ankit-gupta-git/leetcode/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3360-stone-removal-game](https://github.com/ankit-gupta-git/leetcode/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/ankit-gupta-git/leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
