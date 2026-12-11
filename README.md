@@ -74,6 +74,7 @@
 | [0043-multiply-strings](https://github.com/ankit-gupta-git/leetcode/tree/main/0043-multiply-strings/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/ankit-gupta-git/leetcode/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0242-valid-anagram](https://github.com/ankit-gupta-git/leetcode/tree/main/0242-valid-anagram/) | Easy |
+| [0344-reverse-string](https://github.com/ankit-gupta-git/leetcode/tree/main/0344-reverse-string/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ankit-gupta-git/leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/ankit-gupta-git/leetcode/tree/main/1249-minimum-remove-to-make-valid-parentheses/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ankit-gupta-git/leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
@@ -219,6 +220,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/ankit-gupta-git/leetcode/tree/main/0151-reverse-words-in-a-string/) | Medium |
+| [0344-reverse-string](https://github.com/ankit-gupta-git/leetcode/tree/main/0344-reverse-string/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
