@@ -77,6 +77,7 @@
 | [0344-reverse-string](https://github.com/ankit-gupta-git/leetcode/tree/main/0344-reverse-string/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ankit-gupta-git/leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/ankit-gupta-git/leetcode/tree/main/1249-minimum-remove-to-make-valid-parentheses/) | Medium |
+| [1768-merge-strings-alternately](https://github.com/ankit-gupta-git/leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ankit-gupta-git/leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2409-count-days-spent-together](https://github.com/ankit-gupta-git/leetcode/tree/main/2409-count-days-spent-together/) | Easy |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/ankit-gupta-git/leetcode/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
@@ -221,6 +222,7 @@
 | ------- | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/ankit-gupta-git/leetcode/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0344-reverse-string](https://github.com/ankit-gupta-git/leetcode/tree/main/0344-reverse-string/) | Easy |
+| [1768-merge-strings-alternately](https://github.com/ankit-gupta-git/leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
