@@ -222,6 +222,7 @@
 | ------- | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/ankit-gupta-git/leetcode/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0344-reverse-string](https://github.com/ankit-gupta-git/leetcode/tree/main/0344-reverse-string/) | Easy |
+| [0876-middle-of-the-linked-list](https://github.com/ankit-gupta-git/leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/ankit-gupta-git/leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
 ## Design
 | Problem Name | Difficulty |
@@ -231,4 +232,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/ankit-gupta-git/leetcode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0876-middle-of-the-linked-list](https://github.com/ankit-gupta-git/leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 <!---LeetCode Topics End-->
